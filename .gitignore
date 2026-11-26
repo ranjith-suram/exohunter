@@ -8,3 +8,4 @@ data/
 *.duckdb.wal
 .ipynb_checkpoints/
 .DS_Store
+.idea/
